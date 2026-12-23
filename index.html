@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu bản thân - Trương Minh Huy</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background-color: #f0f4f8;
+            padding: 20px;
+        }
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+        }
+        header {
+            background: linear-gradient(135deg, #004e92, #000428);
+            color: #ffffff;
+            padding: 32px 24px;
+            text-align: center;
+        }
+        .avatar {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #ffffff;
+            margin-bottom: 14px;
+        }
+        header h1 {
+            font-size: 1.9rem;
+            margin-bottom: 6px;
+        }
+        header p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+        nav {
+            background: #1a365d;
+            padding: 10px 16px;
+            text-align: center;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            padding: 28px 24px;
+        }
+        section {
+            margin-bottom: 28px;
+        }
+        h2 {
+            color: #004e92;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 6px;
+            margin-bottom: 14px;
+            font-size: 1.35rem;
+        }
+        ul {
+            padding-left: 22px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 10px 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #e8f0fe;
+            color: #004e92;
+        }
+        a.ext-link {
+            color: #004e92;
+            font-weight: 500;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        label {
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            font-family: inherit;
+        }
+        button {
+            width: fit-content;
+            padding: 10px 22px;
+            background-color: #004e92;
+            color: #ffffff;
+            border: none;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #003566;
+        }
+        footer {
+            background: #e2e8f0;
+            text-align: center;
+            padding: 14px;
+            font-size: 0.9rem;
+            color: #475569;
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+            header {
+                padding: 24px 16px;
+            }
+            header h1 {
+                font-size: 1.5rem;
+            }
+            nav a {
+                display: inline-block;
+                margin: 4px 8px;
+            }
+            main {
+                padding: 20px 16px;
+            }
+            th, td {
+                padding: 8px;
+                font-size: 0.9rem;
+            }
+            button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="https://ui-avatars.com/api/?name=Truong+Minh+Huy&size=200&background=0d6efd&color=fff"
+                 alt="Ảnh đại diện của Trương Minh Huy" class="avatar">
+            <h1>Trương Minh Huy</h1>
+            <p>Sinh viên Công nghệ thông tin – Lớp CNNT 3 | Trường Đại học Giao thông Vận tải (UTC)</p>
+        </header>
+
+        <nav>
+            <a href="#gioi-thieu">Giới thiệu</a>
+            <a href="#ky-nang">Kỹ năng &amp; Sở thích</a>
+            <a href="#hoc-tap">Thông tin học tập</a>
+            <a href="#lien-he">Liên hệ</a>
+        </nav>
+
+        <main>
+            <section id="gioi-thieu">
+                <h2>Giới thiệu bản thân</h2>
+                <p>
+                    Xin chào! Mình là <strong>Trương Minh Huy</strong> (MSSV: <strong>261231566</strong>),
+                    hiện đang là sinh viên năm nhất lớp CNNT 3, Khoa Công nghệ thông tin,
+                    Trường Đại học Giao thông Vận tải (UTC). Mình yêu thích lập trình, tìm hiểu về
+                    mạng máy tính và xây dựng các ứng dụng web hiện đại.
+                </p>
+            </section>
+
+            <section id="ky-nang">
+                <h2>Kỹ năng &amp; Sở thích</h2>
+                <ul>
+                    <li><strong>Lập trình:</strong> Đang học C/C++ (sử dụng Dev-C++), HTML5 và CSS3.</li>
+                    <li><strong>Mạng máy tính:</strong> Sử dụng cơ bản các lệnh mạng Windows (ipconfig, ping, tracert, nslookup) và Cisco Packet Tracer.</li>
+                    <li><strong>Công cụ hỗ trợ:</strong> draw.io, Git/GitHub, Microsoft Office, Google Docs.</li>
+                    <li><strong>Sở thích:</strong> Chạy bộ và đá bóng để rèn luyện sức khỏe.</li>
+                </ul>
+            </section>
+
+            <section id="hoc-tap">
+                <h2>Thông tin học tập</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Mục</th>
+                            <th>Thông tin chi tiết</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Họ và tên</td>
+                            <td>Trương Minh Huy</td>
+                        </tr>
+                        <tr>
+                            <td>MSSV</td>
+                            <td>261231566</td>
+                        </tr>
+                        <tr>
+                            <td>Lớp / Khoa</td>
+                            <td>CNNT 3 – Khoa Công nghệ thông tin</td>
+                        </tr>
+                        <tr>
+                            <td>Trường</td>
+                            <td>Trường Đại học Giao thông Vận tải (<a href="https://utc.edu.vn" target="_blank" class="ext-link">utc.edu.vn</a>)</td>
+                        </tr>
+                        <tr>
+                            <td>GitHub</td>
+                            <td><a href="https://github.com/huytruongminh636-lab" target="_blank" class="ext-link">github.com/huytruongminh636-lab</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="lien-he">
+                <h2>Liên hệ</h2>
+                <form onsubmit="alert('Cảm ơn bạn đã gửi lời nhắn!'); return false;">
+                    <div>
+                        <label for="name">Họ và tên</label>
+                        <input type="text" id="name" name="name" placeholder="Nhập họ và tên của bạn" required>
+                    </div>
+                    <div>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                    </div>
+                    <div>
+                        <label for="message">Nội dung</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Nhập lời nhắn..." required></textarea>
+                    </div>
+                    <button type="submit">Gửi tin nhắn</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Trương Minh Huy – Bài thực hành 4 (Nhập môn ngành CNTT)</p>
+        </footer>
+    </div>
+</body>
+</html>
